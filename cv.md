@@ -12,13 +12,13 @@ Staff Software Engineer with 15 years in software, specialising in AI agent plat
 
 ## 🛠️ Key Skills
 
-**Architecture & Leadership:** Distributed systems, multi-tenant Internal Developer Platforms, event-driven and asynchronous architectures, build-vs-buy decisions, product ownership and roadmaps, managing through team leads, hiring, mentoring
+**Architecture & Leadership:** Distributed systems, multi-tenant Internal Developer Platforms, event-driven and asynchronous architectures, build-vs-buy decisions, product ownership and roadmaps, managing through team leads, performance and salary reviews, hiring (screening, pairing and system-design interviews), mentoring
 
 **AI & Security:** LLM agents and orchestration, MCP and tool integration, guardrails and evals, agent sandboxing (gVisor under rootless Podman, seccomp, two-layer egress control; Firecracker evaluated), prompt-injection handling, threat modelling, AppSec, penetration testing tooling, security standards and governance
 
 **Languages:** Go, Rust, Python, Java, Groovy
 
-**Cloud & Platform:** AWS, GCP, Kubernetes (EKS, GKE, multi-region), Terraform, ArgoCD, Crossplane, Config Connector, Cilium, Envoy, GitHub Actions, Jenkins
+**Cloud & Platform:** AWS (multi-account), GCP, Kubernetes (EKS, GKE, multi-region), Terraform and OpenTofu (Terragrunt), Argo CD (multi-cluster), Crossplane, Config Connector, Cilium, Envoy, GitHub Actions, Jenkins
 
 **Data:** PostgreSQL, Redis, Cassandra, Apache Kafka
 
@@ -47,9 +47,11 @@ Staff Software Engineer with 15 years in software, specialising in AI agent plat
 *November 2021 – October 2025*
 
 * Principal architect, product owner and people manager for ~15 engineers, half of them through team leads, building a Kubernetes-based Internal Developer Platform on AWS for Tesco Bank.
+* Ran performance reviews, reviewed salaries over two review cycles and pushed for raises and promotions to senior engineer and team lead; interviewed for teams across CECG at screening, pairing and system-design stages.
 * Designed around a single tenant's needs, the platform's success and purpose-built tooling led ~50 tenant teams (250+ engineers) across the bank to onboard.
-* Partnered with the bank's security department to define new security standards for cloud-native applications and built them into the platform: default-deny networking, admission policies rejecting non-compliant workloads, image scanning at build, deploy and run time, and log forwarding to the bank's SIEM.
+* Partnered with the bank's security department to define new security standards for cloud-native applications and built them into the platform: default-deny networking, admission policies rejecting non-compliant workloads, image scanning at build, deploy and run time, and log forwarding to the bank's SIEM. Drove the fixes from the platform's penetration test.
 * Owned the platform roadmap and build-vs-buy decisions, integrating the bank's existing identity, secrets, vulnerability management and SIEM tooling rather than rebuilding it.
+* Led the 6-person team that designed and built CECG's first product, the Core Platform, from its first version; two client companies beta-tested it.
 * Built an out-of-the-box, containerised Developer Platform deployable in days.
 * As principal engineer on Sky's company-wide CRM monolith, changed how the team shipped: a rebuilt CI/CD path to production, automated PR compliance checks, unit, integration and load tests, trunk-based development, and breaking the monolith into independently deployable services, taking it from two releases a year to production deploys every day.
 
@@ -79,7 +81,7 @@ Staff Software Engineer with 15 years in software, specialising in AI agent plat
 *January 2016 – December 2020*
 
 * Helped design and scale the platform to support 60M concurrent users, running active-active across regions on multiple clusters, each hosting hundreds of tenants and thousands of applications.
-* Led and improved an internal Kubernetes-based PaaS, and built highly available REST APIs and CI/CD pipelines on Kubernetes for microservices.
+* Led and improved an internal Kubernetes-based PaaS, built highly available REST APIs following Domain-Driven Design, and maintained CI/CD pipelines on Kubernetes for microservices.
 * Migrated legacy databases, delivered zero-downtime database and API performance optimisations, and built observability dashboards in Kibana and Grafana.
 
 ---
@@ -103,7 +105,7 @@ Staff Software Engineer with 15 years in software, specialising in AI agent plat
 
 <img src="images/kalschatzi.jpg" height="30" style="vertical-align: middle;"> • **Kalschatzi's Learning Platform** – [GitHub](https://github.com/Kalschatzi) | [Site](https://learn.kalschatzi.com)
 
-* Platform and content for a mentorship project supporting junior engineers; currently mentoring 4 students.
+* Platform and content for a free mentorship project supporting junior engineers: six mentees so far, three of whom have gone on to new jobs.
 
 ---
 
