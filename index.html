@@ -50,15 +50,17 @@ helped design and scale a multi-region, active-active platform serving
 <p><strong>Architecture &amp; Leadership:</strong> Distributed systems,
 multi-tenant Internal Developer Platforms, event-driven and asynchronous
 architectures, build-vs-buy decisions, product ownership and roadmaps,
-managing through team leads, hiring, mentoring</p>
+managing through team leads, performance and salary reviews, hiring
+(screening, pairing and system-design interviews), mentoring</p>
 <p><strong>AI &amp; Security:</strong> LLM agents and orchestration, MCP
 and tool integration, guardrails and evals, agent sandboxing (gVisor
 under rootless Podman, seccomp, two-layer egress control; Firecracker
 evaluated), prompt-injection handling, threat modelling, AppSec,
 penetration testing tooling, security standards and governance</p>
 <p><strong>Languages:</strong> Go, Rust, Python, Java, Groovy</p>
-<p><strong>Cloud &amp; Platform:</strong> AWS, GCP, Kubernetes (EKS,
-GKE, multi-region), Terraform, ArgoCD, Crossplane, Config Connector,
+<p><strong>Cloud &amp; Platform:</strong> AWS (multi-account), GCP,
+Kubernetes (EKS, GKE, multi-region), Terraform and OpenTofu
+(Terragrunt), Argo CD (multi-cluster), Crossplane, Config Connector,
 Cilium, Envoy, GitHub Actions, Jenkins</p>
 <p><strong>Data:</strong> PostgreSQL, Redis, Cassandra, Apache Kafka</p>
 <p><strong>Reliability &amp; Observability:</strong> SLOs, on-call and
@@ -98,6 +100,10 @@ Product Owner &amp; People Manager</p>
 <li>Principal architect, product owner and people manager for ~15
 engineers, half of them through team leads, building a Kubernetes-based
 Internal Developer Platform on AWS for Tesco Bank.</li>
+<li>Ran performance reviews, reviewed salaries over two review cycles
+and pushed for raises and promotions to senior engineer and team lead;
+interviewed for teams across CECG at screening, pairing and
+system-design stages.</li>
 <li>Designed around a single tenant’s needs, the platform’s success and
 purpose-built tooling led ~50 tenant teams (250+ engineers) across the
 bank to onboard.</li>
@@ -105,10 +111,14 @@ bank to onboard.</li>
 standards for cloud-native applications and built them into the
 platform: default-deny networking, admission policies rejecting
 non-compliant workloads, image scanning at build, deploy and run time,
-and log forwarding to the bank’s SIEM.</li>
+and log forwarding to the bank’s SIEM. Drove the fixes from the
+platform’s penetration test.</li>
 <li>Owned the platform roadmap and build-vs-buy decisions, integrating
 the bank’s existing identity, secrets, vulnerability management and SIEM
 tooling rather than rebuilding it.</li>
+<li>Led the 6-person team that designed and built CECG’s first product,
+the Core Platform, from its first version; two client companies
+beta-tested it.</li>
 <li>Built an out-of-the-box, containerised Developer Platform deployable
 in days.</li>
 <li>As principal engineer on Sky’s company-wide CRM monolith, changed
@@ -150,9 +160,9 @@ load test coverage.</li>
 <li>Helped design and scale the platform to support 60M concurrent
 users, running active-active across regions on multiple clusters, each
 hosting hundreds of tenants and thousands of applications.</li>
-<li>Led and improved an internal Kubernetes-based PaaS, and built highly
-available REST APIs and CI/CD pipelines on Kubernetes for
-microservices.</li>
+<li>Led and improved an internal Kubernetes-based PaaS, built highly
+available REST APIs following Domain-Driven Design, and maintained CI/CD
+pipelines on Kubernetes for microservices.</li>
 <li>Migrated legacy databases, delivered zero-downtime database and API
 performance optimisations, and built observability dashboards in Kibana
 and Grafana.</li>
@@ -190,8 +200,9 @@ trading via Interactive Brokers.</p>
 href="https://github.com/Kalschatzi">GitHub</a> | <a
 href="https://learn.kalschatzi.com">Site</a></p>
 <ul>
-<li>Platform and content for a mentorship project supporting junior
-engineers; currently mentoring 4 students.</li>
+<li>Platform and content for a free mentorship project supporting junior
+engineers: six mentees so far, three of whom have gone on to new
+jobs.</li>
 </ul>
 <hr />
 <h2 id="education">🎓 Education</h2>
